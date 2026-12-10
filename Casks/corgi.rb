@@ -4,25 +4,25 @@ cask "corgi" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/corgi"], must_succeed: false
   end
 
-  version "2.74.4"
+  version "2.74.5"
 
   on_macos do
     on_arm do
-      sha256 "1afe9e96e166a62adb75a838ca5efbb4713386faa8b84f13dad4093ef60f7618"
+      sha256 "c7f0f0bb6af253e66f9371a2052d417f1c08e5a0c9ff4ee404b2c1333727154b"
       url "https://github.com/Andriiklymiuk/corgi/releases/download/v#{version}/corgi_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f79ebf92166082da89d877e26fabca855d20b523cf172e71fee34fa1c8d93ff4"
+      sha256 "bae23f44d99156f00705543186db6434530a94b5a5bb262f835c1e9020ee68ee"
       url "https://github.com/Andriiklymiuk/corgi/releases/download/v#{version}/corgi_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "66aee022a6f7384ff3af0c9e9b70538f04ecf7ab09c8a00142e85e8bf3802f45"
+      sha256 "214bb42e0cd01c6fdd2016393d5843e3a6d752a0be2f8d079f562834917c7fb1"
       url "https://github.com/Andriiklymiuk/corgi/releases/download/v#{version}/corgi_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "fbaa2e809d7bf0057a68ce2da5dc2c1e077739323b0c2f518534d67b893b2116"
+      sha256 "4ed346f25744bb192cf71ef84e2bac7f9bbb428259eba4ccd07be61233999937"
       url "https://github.com/Andriiklymiuk/corgi/releases/download/v#{version}/corgi_#{version}_linux_amd64.tar.gz"
     end
   end
