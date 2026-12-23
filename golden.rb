@@ -1,22 +1,22 @@
 class Golden < Formula
   desc "Run and test Postman v2.1 collections from the terminal. The CLI for Golden Retriever."
   homepage "https://github.com/Andriiklymiuk/golden-cli"
-  version "2.1.5"
+  version "2.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Andriiklymiuk/golden-cli/releases/download/v2.1.5/golden-cli-aarch64-apple-darwin.tar.xz"
+      url "https://github.com/Andriiklymiuk/golden-cli/releases/download/v2.2.0/golden-cli-aarch64-apple-darwin.tar.xz"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Andriiklymiuk/golden-cli/releases/download/v2.1.5/golden-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "c6089344ffd5595d57eb2c7b5301075c0af49d747f84a6d18746c7888cee5652"
+      url "https://github.com/Andriiklymiuk/golden-cli/releases/download/v2.2.0/golden-cli-x86_64-apple-darwin.tar.xz"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Andriiklymiuk/golden-cli/releases/download/v2.1.5/golden-cli-aarch64-unknown-linux-musl.tar.xz"
+      url "https://github.com/Andriiklymiuk/golden-cli/releases/download/v2.2.0/golden-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "931adb77cf36b09aca85012c6966f61bef88ff168b0daa341e7a68181d25a615"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Andriiklymiuk/golden-cli/releases/download/v2.1.5/golden-cli-x86_64-unknown-linux-musl.tar.xz"
+      url "https://github.com/Andriiklymiuk/golden-cli/releases/download/v2.2.0/golden-cli-x86_64-unknown-linux-musl.tar.xz"
     end
   end
   license "MIT"
