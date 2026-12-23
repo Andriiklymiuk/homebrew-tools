@@ -4,25 +4,25 @@ cask "corgi" do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/corgi"], must_succeed: false
   end
 
-  version "2.79.0"
+  version "2.79.1"
 
   on_macos do
     on_arm do
-      sha256 "9b8e4c0bc400800d97517a7b7b6deb31f02b1b6ca7e403207b3973698bbc0bf0"
+      sha256 "4eb7c929d6608706e8dc693ee2e411f292113a76ebbe52167c51212b46eb7f51"
       url "https://github.com/Andriiklymiuk/corgi/releases/download/v#{version}/corgi_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b9cd90a5cfc710ade9e5488f4e66d34527a5c5ee8d06b819c1ed4de16ade713a"
+      sha256 "4a2da07475e894a3781f26b1644683b0fc7c8e878a52aa90974e4838cf013cec"
       url "https://github.com/Andriiklymiuk/corgi/releases/download/v#{version}/corgi_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "9d631dd120f4dd013227350cd5c601a8620408bac8626343c06f099ada867e21"
+      sha256 "701d3b0ab1af318453b783404484a3c117f212538700cbd082e76740183796b0"
       url "https://github.com/Andriiklymiuk/corgi/releases/download/v#{version}/corgi_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "cf3b6e48de1303572ac7303bc5de5d814a15be5f05806fd45a79bcfb9d9f7e8e"
+      sha256 "9fa2c011fd9ae9aac5399b2f8d2242cd997de84966e1121ce179a681c129adf1"
       url "https://github.com/Andriiklymiuk/corgi/releases/download/v#{version}/corgi_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -42,7 +42,7 @@ cask "corgi" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     What's new: https://github.com/Andriiklymiuk/corgi/releases/tag/v#{version}
     Tab completion installed for bash, zsh, fish - if <TAB> shows files: corgi completion zsh --help
   EOS
